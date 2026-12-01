@@ -4,3 +4,11 @@ body{
     font-family: Arial, sans-serif;
     font-size: large;
 }
+
+#about{
+    text-decoration: none;
+    color: white;
+    background-color: chocolate;
+    padding: 10px;
+    border-radius: 25px;
+}
